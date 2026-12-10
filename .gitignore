@@ -47,3 +47,6 @@ venv.bak/
 
 # Logs
 *.log
+
+# Keep the generic config generator tracked; its generated config stays ignored.
+!config/update_config.py
