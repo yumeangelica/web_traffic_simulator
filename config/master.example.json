@@ -1,0 +1,9 @@
+{
+  "clicks_per_target": 1000,
+  "parallel_workers": 4,
+  "max_concurrent_targets": 2,
+  "min_delay": 1,
+  "max_delay": 300,
+  "agents_file": "rotation_agents.txt",
+  "targets_file": "targets.json"
+}

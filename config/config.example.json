@@ -1,0 +1,9 @@
+{
+  "detail_url": "https://example.com/article?id=1",
+  "click_url": "https://example.com/click",
+  "data_id": "1",
+  "run_count": 20,
+  "agents_file": "rotation_agents.txt",
+  "min_delay": 1,
+  "max_delay": 300
+}
