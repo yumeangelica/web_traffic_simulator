@@ -1,0 +1,16 @@
+[
+  {
+    "name": "example-article-1",
+    "detail_url": "https://example.com/article?id=1",
+    "click_url": "https://example.com/click",
+    "data_id": "1",
+    "done": false
+  },
+  {
+    "name": "example-article-2",
+    "detail_url": "https://example.com/article?id=2",
+    "click_url": "https://example.com/click",
+    "data_id": "2",
+    "done": true
+  }
+]

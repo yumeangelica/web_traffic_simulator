@@ -25,11 +25,11 @@ DEFAULT_ID_PATTERN = r"var\s+id\s*=\s*(\d+)"
 DEFAULT_CLICK_PATH = "/click"
 
 
-def build_config(url, click_url, user_id, existing=None):
+def build_config(url, click_url, data_id, existing=None):
     config = {
         "detail_url": url,
         "click_url": click_url,
-        "user_id": user_id,
+        "data_id": data_id,
         "run_count": 300,
         "agents_file": "rotation_agents.txt",
         "min_delay": 1,
@@ -57,8 +57,8 @@ def update_config(url, click_url=None, click_path=DEFAULT_CLICK_PATH,
     if not match:
         print("Could not find the session id with the given pattern.")
         return False
-    user_id = match.group(1)
-    print(f"Found session id: {user_id}")
+    data_id = match.group(1)
+    print(f"Found session id: {data_id}")
 
     if not click_url:
         parsed = urlparse(url)
@@ -72,7 +72,7 @@ def update_config(url, click_url=None, click_path=DEFAULT_CLICK_PATH,
             except json.JSONDecodeError:
                 print("Existing config.json is invalid; writing fresh defaults.")
 
-    config = build_config(url, click_url, user_id, existing)
+    config = build_config(url, click_url, data_id, existing)
     with open(config_path, "w", encoding="utf-8") as handle:
         json.dump(config, handle, indent=2)
     print(f"Configuration written to {config_path}")

@@ -2,10 +2,13 @@
 .DS_Store
 **/.DS_Store
 
-# Configuration files (contains sensitive data)
-config/config.json
-config/rotation_agents.txt
-config/
+# Configuration holds the real targets you are authorized to test, so everything
+# under config/ is ignored. The tracked exceptions below are the generic tooling
+# and the *.example.* templates you copy to create your own config.
+config/*
+!config/update_config.py
+!config/*.example.json
+!config/*.example.txt
 
 # Python
 __pycache__/
@@ -47,6 +50,4 @@ venv.bak/
 
 # Logs
 *.log
-
-# Keep the generic config generator tracked; its generated config stays ignored.
-!config/update_config.py
+.venv/
